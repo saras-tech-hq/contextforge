@@ -17,6 +17,8 @@ playwright-report/
 *.local
 
 # IDE
+.cursor/
+.ohmyagent/
 .vscode/
 .idea/
 *.swp
@@ -32,3 +34,7 @@ Thumbs.db
 
 # Zip artifacts
 *.zip
+
+# Generated image assets
+Gemini_Generated_Image_*.png
+*.generated.png
