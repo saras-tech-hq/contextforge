@@ -1,10 +1,13 @@
 # 30-day calendar (drafts only — no auto-post)
 
+> **HN status (2026-11-16):** Show HN is **temporarily restricted for this account**. HN's own notice: build account history first, then post an *occasional* Show HN. Do **not** retry daily. Re-check only after genuine participation.
+
 | Day | Channel | Asset | Approval |
 | --- | --- | --- | --- |
 | 1 | GitHub | Push growth docs + homepage (this branch) | push |
 | 1 | GitHub repo | Description + topics (UI) | owner UI |
-| 2 | Show HN | `drafts/show-hn.md` | post |
+| 2 | ~~Show HN~~ **BLOCKED** | `drafts/show-hn.md` (keep for later) | HN restriction |
+| 2 | Reddit — one allowed thread, or Dev.to | `articles/01-paste-docs.md` | post |
 | 3 | Dev.to / personal blog | `articles/01-paste-docs.md` | post |
 | 5 | Reddit r/ChatGPT (check sidebar) | `drafts/reddit-chatgpt.md` | post |
 | 7 | LinkedIn | `drafts/linkedin.md` | post |
